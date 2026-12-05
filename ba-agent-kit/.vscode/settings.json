@@ -2,5 +2,8 @@
   "editor.fontSize": 16,
   "terminal.integrated.fontSize": 16,
   "markdown.preview.fontSize": 16,
-  "workbench.startupEditor": "readme"
+  "workbench.startupEditor": "readme",
+  "airun.settings": {
+    "workspaceId": "290e2d15-674f-46af-917d-ee1b51d77803"
+  }
 }

@@ -38,7 +38,9 @@
    claude mcp add --transport http atlassian https://mcp.atlassian.com/v2/mcp
    ```
 4. In the Claude Code session type `/mcp`, choose **atlassian**, authenticate in the browser (OAuth), and allow access to your demo site.
-5. Check: type `/agents` - you should see **ba-agent**. Type `/` - you should see `/seed-jira`, `/refine-epic`, `/publish-to-jira`, `/traceability-pr`.
+5. Check: type `/agents` - you should see **ba-agent**. Ask "What skills are available?" - you should see **gherkin-ac**.
+   Test the linter: `python .claude/skills/gherkin-ac/scripts/lint_gherkin.py expected/features` -> PASS (needs Python 3; on Windows try `py`).
+   Type `/` - you should see `/seed-jira`, `/refine-epic`, `/publish-to-jira`, `/traceability-pr`.
 6. Quick test: ask "List my Jira projects". You should see MIC.
 
 If the Atlassian MCP connection is refused on the free plan, check the plan requirements on
@@ -75,7 +77,7 @@ Note the epic key. If it is not MIC-1, use your key everywhere below.
 
 ## 5. Dry run (15 min)
 1. `/refine-epic MIC-1` - allow the attachment download when asked.
-2. Compare `output/MIC-1-refinement.md` with `expected/MIC-1-refinement.md`. It must contain: a spike, the
+2. Compare `output/MIC-1-refinement.md` with `expected/MIC-1-refinement.md`. It must contain `output/features/*.feature` files with linter PASS, a spike, the
    "skip regression tests" conflict, the undefined delay, the Docuvera export gap, DoR fails with reasons.
 3. `/publish-to-jira MIC-1` - review the table, type **APPROVE**, approve each write. Check Jira: 7 stories under the epic, label `ba-agent-draft`, summary comment.
 4. Optional: `/traceability-pr MIC-1` and check the pull request on GitHub.

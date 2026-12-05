@@ -35,3 +35,15 @@ Quality depends on the KB and the ticket; it can miss domain nuance; long attach
 
 **12. How does it fit the SDLC?**
 Discovery and refinement: it drafts; the BA and product owner review in refinement; DoR gates the sprint; traceability PR links requirements to delivery; the same artefacts feed testing and acceptance.
+
+**13. What is the difference between the agent, the skill, MCP and the knowledge base?**
+The agent is the role and workflow (BA: read, analyse, draft, ask for approval). The skill is packaged, reusable expertise loaded only when needed - here Gherkin rules plus a linter script - and any agent (BA or QA) can reuse it. MCP gives tools to act in other systems (Jira). The knowledge base is the team's standards (DoR, NFRs, glossary) that the agent must follow.
+
+**14. Why put a script in the skill?**
+Rules in a prompt are guidance; a script is a deterministic check. The linter rejects vague criteria and missing negative paths every time, so DoR2 is evidence-based, not the model's opinion.
+
+**15. Why not "Gherkin" in the KB only?**
+The KB says what our standards are; the skill says how to apply one of them and checks it. Keeping it as a skill makes it portable to the QA agent, which will generate tests from the same .feature files.
+
+**16. Why a demo Jira site and not EPAM Jira?**
+EPAM Jira is self-hosted behind SSO; the Atlassian Rovo MCP server targets Jira Cloud, and connecting an external AI tool to EPAM data needs security approval. A demo site with synthetic data shows the same workflow without that risk; on a real project we'd use the client's approved Jira and AI tooling.

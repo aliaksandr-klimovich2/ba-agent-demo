@@ -6,6 +6,7 @@ The agent refines Jira epics for the **GMI Oncology HCP chatbot** project (Jira 
 ## Where things are
 - `kb/` - team knowledge base. Always read it before writing requirements. It wins over general knowledge.
 - `.claude/agents/ba-agent.md` - the BA agent role, rules and output format.
+- `.claude/skills/gherkin-ac/` - skill: writes and lints Gherkin acceptance criteria (`.feature` files).
 - `.claude/commands/` - `/refine-epic`, `/publish-to-jira`, `/seed-jira`, `/traceability-pr`.
 - `seed/` - demo tickets and the RFP attachment used to set up Jira (synthetic data only).
 - `output/` - drafts the agent writes. Nothing goes to Jira before a human approves.

@@ -14,6 +14,7 @@ acceptance criteria, NFRs, conflicts, client questions and a Definition of Ready
 ## Contents
 ```
 .claude/agents/ba-agent.md     agent role, inputs, output format, rules
+.claude/skills/gherkin-ac/      skill: Gherkin AC rules + linter script (lint_gherkin.py)
 .claude/commands/              /seed-jira  /refine-epic  /publish-to-jira  /traceability-pr
 .claude/settings.json          guardrails: read allowed, writes ask, deletes denied
 .vscode/                       recommended extensions and font sizes for recording
@@ -22,6 +23,7 @@ CLAUDE.md                      project memory and non-negotiable rules
 kb/                            story template, DoR, glossary, NFRs, compliance, product context
 seed/                          demo epic, linked tickets, comments, RFP extract PDF
 expected/MIC-1-refinement.md   dry-run output: what a good run looks like
+expected/features/             sample validated .feature file
 docs/SETUP_GUIDE.md            step by step, about 45-60 minutes
 docs/VIDEO_SCRIPT.md           7-minute script with timings
 docs/QA_PREP.md                likely panel questions and answers

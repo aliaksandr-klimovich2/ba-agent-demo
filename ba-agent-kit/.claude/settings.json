@@ -11,7 +11,10 @@
       "mcp__atlassian__listJiraIssueLinkTypes",
       "mcp__atlassian__listJiraProjectIssueTypesMetadata",
       "mcp__atlassian__downloadJiraIssueAttachment",
-      "mcp__atlassian__getJiraCurrentUser"
+      "mcp__atlassian__getJiraCurrentUser",
+      "Bash(python .claude/skills/gherkin-ac/scripts/lint_gherkin.py:*)",
+      "Bash(py .claude/skills/gherkin-ac/scripts/lint_gherkin.py:*)",
+      "Edit(./output/features/**)"
     ],
     "ask": [
       "mcp__atlassian__createJiraIssue",
