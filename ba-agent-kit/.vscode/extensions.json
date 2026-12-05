@@ -1,0 +1,7 @@
+{
+  "recommendations": [
+    "anthropic.claude-code",
+    "atlassian.atlascode",
+    "github.vscode-pull-request-github"
+  ]
+}
